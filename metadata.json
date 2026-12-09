@@ -1,0 +1,6 @@
+{
+  "name": "DirectRMM",
+  "description": "Zero-server direct peer-to-peer Windows RMM and on-demand Remote Desktop console over TLS WebSockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
